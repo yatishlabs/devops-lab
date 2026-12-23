@@ -1,0 +1,27 @@
+-------------------kubectl commands-------------------
+
+Namespaces
+1. kubectl create namespace <name> - To create namespace
+2. kubectl get namespaces - To check namespace
+3. kubectl delete namespaces - To delee namespace
+
+Cluster & Connection
+1. kubectl get nodes - list the machines in the cluster
+2. kubectl get pods
+
+Context - shortuts on your laptops
+1. kubectl config current-contexts - shows which context we are using
+2. kubectl config get-contexts - list all the contexts
+3. kubectl config set-context <name> --cluster <cluster-name> --user <username> --namespace <ns-name> - create short for specific env
+
+Deployments & Pods
+
+1. kubectl apply -f path/<deployment>.yaml - creates new deployment
+2. kubectl get deployments - list all the deployments
+3. kubectl get pods - list all the pods in their status
+4. kubectl describe pod <pod-name> - to check pod details
+5. kubectl describe deployment <deployments-name> - shows the deployments info
+6. kubectl scale deployments <deployment-name> --replicas=3 - to scale the replicas
+7. kubectl rollout status deployments <deployment-name> - to watch the roll out happening
+8. kubectl rollout undo deployments <d-name> - to go back to previous version
+9. kubectl rollout history deployment <d-name> - shows the versions
